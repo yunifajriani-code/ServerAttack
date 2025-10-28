@@ -2,9 +2,11 @@
   "name": "ddos-test-server-2",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node Serverattacknini.js",
+    "dev": "nodemon Serverattacknini.js"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +14,15 @@
   "dependencies": {
     "body-parser": "^2.2.0",
     "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
     "morgan": "^1.10.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yunifajriani-code/ServerAttack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yunifajriani-code/ServerAttack/issues"
+  },
+  "homepage": "https://github.com/yunifajriani-code/ServerAttack#readme"
 }
